@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "P&OpenV1.0",
+  "version": "1.0",
+  "description": "copy!",
+  "action": {
+    "default_popup": "popup.html"
+    
+  },
+  "permissions": ["activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"]
+}
